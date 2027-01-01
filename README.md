@@ -1,4 +1,3 @@
-# Child-Day-Care-Management-System-MCA-Semester-II-
 # Child Day Care Management System
 
 ## Project Overview
